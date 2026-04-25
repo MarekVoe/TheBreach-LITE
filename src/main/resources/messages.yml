@@ -1,0 +1,7 @@
+prefix: "&6TheBreach &8» "
+
+join: "&aJoined the queue."
+leave: "&cLeft the queue."
+
+game-starting: "&eGame starts in %seconds%s"
+game-started: "&aBattle has begun!"

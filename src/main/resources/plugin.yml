@@ -1,0 +1,10 @@
+name: TheBreach
+author: MarekVoe
+version: 0.0.1
+main: dev.marekvoe.thebreach.TheBreachPlugin
+api-version: 1.21
+commands:
+  thebreach:
+    description: Main command for The Breach plugin
+    usage: /thebreach <subcommand>
+    aliases: [tb]

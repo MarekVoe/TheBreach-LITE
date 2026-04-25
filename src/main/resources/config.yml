@@ -1,0 +1,16 @@
+# Configuration file for TheBreach plugin
+
+# server-mode can be SINGLE or BUNGEE, SINGLE - Single server instance, BUNGEE - BungeeCord proxy network
+server-mode: SINGLE
+
+# Debug mode for logging additional information, set to true to enable debug logs
+debug: false
+
+# Web server configuration for The Breach plugin, used for API endpoints and web interface
+web:
+  enabled: true
+  port: 8080
+
+# Game settings for The Breach plugin, including minimum players required and countdown time before the game starts
+game:
+  countdown: 15
